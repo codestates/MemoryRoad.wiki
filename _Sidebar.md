@@ -7,7 +7,7 @@
   - [Team Rule]
 - #### 기획
   - [Requirements](https://github.com/codestates/im34project11/wiki/Requirements)
-  - [DB schema]
+  - [DB schema](https://github.com/codestates/MemoryRoad/wiki/DB-Schema)
   - [Wireframe]
   - [UI Design]
   - Final App View
