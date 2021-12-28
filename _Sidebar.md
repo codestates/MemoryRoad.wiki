@@ -6,7 +6,7 @@
   - [Worklog]
   - [Team Rule]
 - #### 기획
-  - [Requirements]
+  - [Requirements](https://github.com/codestates/im34project11/wiki/Requirements)
   - [DB schema]
   - [Wireframe]
   - [UI Design]
