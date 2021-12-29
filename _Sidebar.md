@@ -4,7 +4,7 @@
 
 - #### 팀
   - [Worklog]
-  - [Team Rule]
+  - [Team Rule](https://github.com/codestates/MemoryRoad/wiki/Team-Rule)
 - #### 기획
   - [Requirements](https://github.com/codestates/im34project11/wiki/Requirements)
   - [DB schema](https://github.com/codestates/MemoryRoad/wiki/DB-Schema)
