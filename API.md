@@ -162,4 +162,16 @@ Swagger
 </div>
 </details>
 
+## wards
 
+![](https://images.velog.io/images/haribo/post/2dbbd31d-1c49-4203-b373-3bdea5a7fc31/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-30%2023-40-53.png)
+
+<details>
+<summary>GET /wards</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/5afc9cd3-0c65-449d-acd5-4ff715cee5d0/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-31%2000-04-28.png)
+
+
+</div>
+</details>
