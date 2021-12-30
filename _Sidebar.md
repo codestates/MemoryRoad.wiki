@@ -1,6 +1,6 @@
 
 - #### 홈
-  - [Project Intro]
+  - [Project Intro](https://github.com/codestates/MemoryRoad/wiki)
 
 - #### 팀
   - [Worklog](https://github.com/codestates/MemoryRoad/wiki/Worklog)
