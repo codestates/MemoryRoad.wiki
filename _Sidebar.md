@@ -12,5 +12,5 @@
   - [UI Design]
   - Final App View
   - [API](https://github.com/codestates/MemoryRoad/wiki/API)
-  - [FlowChart](https://github.com/codestates/MemoryRoad/wiki/Flow Chart)
+  - [Flow Chart](https://github.com/codestates/MemoryRoad/wiki/FlowChart)
   - [System Architecture](https://github.com/codestates/MemoryRoad/wiki/System-Architecture)
