@@ -13,7 +13,7 @@
   - Final App View
   - [API]
   - [FlowChart]
+  - [System Architecture](https://github.com/codestates/MemoryRoad/wiki/System-Architecture)
 
 - #### 기술 레퍼런스
-  - [System Architecture](https://github.com/codestates/MemoryRoad/wiki/System-Architecture)
 <br/>
