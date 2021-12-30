@@ -2,9 +2,7 @@ Swagger
 ========
 [Memory-Road-API](https://app.swaggerhub.com/apis/PippasSong/memoryroad/1.0.0?loggedInWithGitHub=true)
 
-<details open>
-<summary>users</summary>
-<div markdown="1">
+
 
 ![](https://images.velog.io/images/haribo/post/539392f4-4bc5-44dc-81aa-3943d0224bd7/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-30%2023-40-19.png)
 
@@ -89,9 +87,6 @@ Swagger
 </details>
 
 
-
-</div>
-</details>
 
 <details open>
 <summary>routes</summary>
