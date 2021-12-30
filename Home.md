@@ -1,7 +1,28 @@
-Welcome to
+Logo
+=============
+<br>
+
+![MeMoryRoadLogo](https://user-images.githubusercontent.com/60086935/147746699-55a6b53a-b9a1-4a14-85a2-7df6f64ca18d.png)
+
+
+About
+=============
+기억을 찾아 갤러리를 헤매는 당신을 위한 기록앱, Memory Road
+
+
+
+Feature
 =============
 
-MemoryRoad(추억길)은
+  - 내가 원하는 장소를 사진과 함께 저장할 수 있습니다.
+
+  - 나와 친구들이 다녔던 흔적을 흐름에 따라 연결하여 볼 수 있습니다.
+
+
+  - 지역, 시간, 색상 등을 기준으로 기록을 정리할 수 있습니다.
+
+
+  - 오직 당신만이 기록한 장소를 찾는 재미도 있습니다.
 
 
 
@@ -14,27 +35,5 @@ MemoryRoad(추억길)은
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-팀원을 소개합니다.
-=============
-
-   |        이름          |      포지션        |    GITHUB   |
-   |:---: | :---: |  :---: |
-   | 양재영(팀장)   |   Back-End   |[<img width="163" alt="양재영" src="https://user-images.githubusercontent.com/60086935/147715821-375ee691-cefe-469d-b07c-41aff7f615a3.png">](https://github.com/jyang510)|
-   | 김동운(팀원) | Back-End     | [<img width="163" alt="김동운" src="https://user-images.githubusercontent.com/60086935/147715822-b56232c3-b4e6-4827-8bba-85c701895222.png">](https://github.com/PippasSong)|
-   | 이승연(팀원)| Front-End   |[<img width="163" alt="이승연" src="https://user-images.githubusercontent.com/60086935/147715820-27c33a93-552a-49ba-a366-100001a9394d.png">](https://github.com/ciocio97)|
-   | 노학민(팀원)|   Front-End     | [<img width="163" alt="노학민" src="https://user-images.githubusercontent.com/60086935/147715816-aa4f63bd-9704-4d0d-88d9-376820c55574.png">](https://github.com/haagmin5382)|
 
 
