@@ -32,4 +32,17 @@ Architecture
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white">
 <br />
 
+## Deployment
+<img src="https://img.shields.io/badge/Route 53-232F3E?style=for-the-badge&logo=Amazon AWS&logoColor=white">
+<br />
+<img src="https://img.shields.io/badge/Cloud Front-232F3E?style=for-the-badge&logo=Amazon AWS&logoColor=white">
+<br />
+<img src="https://img.shields.io/badge/S3-232F3E?style=for-the-badge&logo=Amazon AWS&logoColor=white">
+<br />
+<img src="https://img.shields.io/badge/Load Balancer-232F3E?style=for-the-badge&logo=Amazon AWS&logoColor=white">
+<br />
+<img src="https://img.shields.io/badge/EC2-232F3E?style=for-the-badge&logo=Amazon AWS&logoColor=white">
+<br />
+<img src="https://img.shields.io/badge/RDS-232F3E?style=for-the-badge&logo=Amazon AWS&logoColor=white">
+<br />
 ## Tools
