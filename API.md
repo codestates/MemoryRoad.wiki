@@ -88,9 +88,7 @@ Swagger
 
 
 
-<details open>
-<summary>routes</summary>
-<div markdown="1">
+## routes
 
 ![](https://images.velog.io/images/haribo/post/f4c93bdd-fe1e-4195-91dc-ed06a24a3371/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-30%2023-40-34.png)
 
@@ -165,5 +163,3 @@ Swagger
 </details>
 
 
-</div>
-</details>
