@@ -8,7 +8,7 @@
 - #### 기획
   - [Requirements](https://github.com/codestates/im34project11/wiki/Requirements)
   - [DB schema](https://github.com/codestates/MemoryRoad/wiki/DB-Schema)
-  - [Wireframe]
+  - [Wireframe](https://github.com/codestates/MemoryRoad/wiki/Wireframe)
   - [UI Design]
   - Final App View
   - [API](https://github.com/codestates/MemoryRoad/wiki/API)
