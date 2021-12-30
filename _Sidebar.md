@@ -3,7 +3,7 @@
   - [Project Intro]
 
 - #### 팀
-  - [Worklog]
+  - [Worklog](https://github.com/codestates/MemoryRoad/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/MemoryRoad/wiki/Team-Rule)
 - #### 기획
   - [Requirements](https://github.com/codestates/im34project11/wiki/Requirements)
