@@ -15,5 +15,5 @@
   - [FlowChart]
 
 - #### 기술 레퍼런스
-  - [System Architecture]
+  - [System Architecture](https://github.com/codestates/MemoryRoad/wiki/System-Architecture)
 <br/>
