@@ -5,10 +5,26 @@ Flow Chart
 
 Link
 ----
-[MeMoryRoad Flow-Chart Link](https://www.figma.com/file/Q72HzTV1AWeYs0BY0I9Yul/21.12.30-MeMoryRoad-Flow-Chart?node-id=0%3A1)
+
+  [MeMoryRoad Flow-Chart Link](https://www.figma.com/file/Q72HzTV1AWeYs0BY0I9Yul/21.12.30-MeMoryRoad-Flow-Chart?node-id=0%3A1)
+
 
 Details
 -------
 
 
-<img src="https://user-images.githubusercontent.com/80025242/147732634-65088a06-8e82-41dc-acf8-698c1019767b.jpg" width="700">
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/80025242/147732634-65088a06-8e82-41dc-acf8-698c1019767b.jpg" width="700">
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/80025242/147746824-6d3fc956-3472-4c37-a62f-64e9955fa7f7.jpg" width="700">
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/80025242/147747095-8bd19150-4b08-4a34-bcd4-55b80323491d.jpg" width="700">
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/80025242/147747218-e8036ae8-3cfa-4b99-976e-6222d4bc2d56.jpg" width="700">
+</p>
