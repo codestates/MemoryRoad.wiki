@@ -90,3 +90,81 @@ Swagger
 
 </div>
 </details>
+
+<details>
+<summary>routes</summary>
+<div markdown="1">
+
+<details>
+<summary>GET /routes</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/d7c021c9-85ae-4f74-9655-0c305c15ea48/routesget.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>POST /routes</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/a561267c-e67b-41e6-97fc-95270f0d12f6/routespost.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>PATCH /routes/{routeId}</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/1d89daa4-7ab0-47f9-8db5-3bab1cca7d2e/routespatch.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>DELETE /routes/{routeId}</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/705e1659-c545-45a6-87cf-a7a02b39f89e/routesdelete.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>GET /routes/{routeId}/dots</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/4a5d11bb-bb10-4f50-8e9f-a299ab6b7227/dotsget.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>PATCH /routes/{routeId}/dots/{dotId}</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/23e284b0-fab6-4df2-be77-cda1b3bd04f8/dotspatch.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>DELETE /routes/{routeId}/dots/{dotId}</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/1e9e8338-d0a8-4eab-a6d5-8bcfdc403a16/dotsdelete.png)
+
+
+</div>
+</details>
+
+
+</div>
+</details>
