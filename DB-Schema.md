@@ -22,6 +22,6 @@ Details
 
 <br/>
 
-![MemoryRoad](https://images.velog.io/images/haribo/post/05104687-da3f-4176-b624-eb713a167d7c/memory%20road%20(4).png)
+![MemoryRoad](https://images.velog.io/images/haribo/post/4180e9d5-93f4-41a5-a20d-3b6b1cf5c213/memory%20road%20(5).png)
 
 <br/>
