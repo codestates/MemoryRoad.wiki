@@ -131,7 +131,7 @@ Details
 
 <h3>routes</h3>
 
-![](https://images.velog.io/images/haribo/post/f4c93bdd-fe1e-4195-91dc-ed06a24a3371/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-30%2023-40-34.png)
+![](https://images.velog.io/images/haribo/post/c3c519b0-6ea0-4986-b5c1-65b1c9ac6748/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-31%2017-14-15.png)
 
 <details>
 <summary>GET /routes</summary>
