@@ -177,7 +177,7 @@ Details
 <summary>GET /routes/{routeId}/pins</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/4a5d11bb-bb10-4f50-8e9f-a299ab6b7227/dotsget.png)
+![](https://images.velog.io/images/haribo/post/13e4d93c-7a8d-443d-b209-8a1b759e3ae4/getpins.png)
 
 
 </div>
@@ -187,7 +187,7 @@ Details
 <summary>PATCH /routes/{routeId}/pins/{pinId}</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/23e284b0-fab6-4df2-be77-cda1b3bd04f8/dotspatch.png)
+![](https://images.velog.io/images/haribo/post/bdc91831-a76e-4d72-9471-53e1566d64af/patchpins.png)
 
 
 </div>
@@ -197,7 +197,7 @@ Details
 <summary>DELETE /routes/{routeId}/pins/{pinId}</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/1e9e8338-d0a8-4eab-a6d5-8bcfdc403a16/dotsdelete.png)
+![](https://images.velog.io/images/haribo/post/e8d0af55-ebc1-4247-aa64-749453cb962e/deletepins.png)
 
 
 </div>
