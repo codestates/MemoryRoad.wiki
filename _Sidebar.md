@@ -9,7 +9,7 @@
   - [Requirements](https://github.com/codestates/im34project11/wiki/Requirements)
   - [DB schema](https://github.com/codestates/MemoryRoad/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/MemoryRoad/wiki/Wireframe)
-  - [UI Design]
+  - [UI Design](https://github.com/codestates/MemoryRoad/wiki/UI-Design)
   - Final App View
   - [API](https://github.com/codestates/MemoryRoad/wiki/API)
   - [Flow Chart](https://github.com/codestates/MemoryRoad/wiki/Flow-Chart)
