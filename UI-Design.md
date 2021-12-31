@@ -111,7 +111,7 @@ Details
 <div>
 
 <p align="center">
-준비중입니다.
+<img src="https://user-images.githubusercontent.com/80025242/147802948-4a1cca98-f717-4954-be81-7a50f22e05a6.png">
 </p>
 </div>
 </details>
