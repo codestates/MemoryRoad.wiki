@@ -4,7 +4,7 @@ Swagger
 
 ## users
 
-![](https://images.velog.io/images/haribo/post/539392f4-4bc5-44dc-81aa-3943d0224bd7/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-30%2023-40-19.png)
+![](https://images.velog.io/images/haribo/post/ca09a76f-b182-48c0-918a-6e4fdaa26b6a/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-31%2009-33-32.png)
 
 <details>
 <summary>POST /users</summary>
@@ -70,7 +70,27 @@ Swagger
 <summary>POST /users/auth/local</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/48ba6e62-0f5f-4920-ab16-e333da6c2b14/userslocal.png)
+![](https://images.velog.io/images/haribo/post/16c57bfa-232c-4b70-b3ce-d9497486cef0/userslogin.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>POST /users/auth/local/email</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/11a19627-1ce0-4440-b1bd-79339d74a57c/usersemail.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>POST /users/auth/local/password</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/5462f5e6-9586-4b62-b8d0-632707ed457c/userspassword.png)
 
 
 </div>
