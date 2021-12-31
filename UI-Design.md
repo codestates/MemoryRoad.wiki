@@ -74,3 +74,69 @@ Details
 </p>
 
 </details>
+
+<details>
+<summary>My Route Store</summary>
+<div>
+
+<h4>My Route Store</h4>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796458-9126b3c2-f317-4197-9245-9f7324247d6a.png">
+</p>
+
+<h4>My Route Cards</h4>
+
+</div>
+</details>
+
+<details>
+<summary>Create My Route</summary>
+
+<h4>Create My Route_landing_page</h4>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796544-94df8fbd-ae17-43bf-8c94-f44d6c9acef4.png">
+</p>
+
+<h4>Create My Route_inner_sidebar</h4>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796541-d769e004-a097-49dd-b379-6d1d57886070.png">
+</p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796540-3f4fb959-9b98-4416-bda7-28eea75ce3c2.png">
+</p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796536-01b6f27d-2ddd-422c-8c00-99e85b6b790e.png">
+</p>
+
+<h4>Create My Route_check_full_contents</h4>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796729-e8ee9fbb-4424-4498-9ae9-8ba26798bdb0.png">
+</p>
+
+<h4>Create My Route_save_route</h4>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796726-cafd0404-e9f5-41f9-9ca3-171a66170c2c.png">
+</p>
+
+<h4>Create My Route_redirect_mypage</h4>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796725-101d0627-80ca-45bb-ba5d-bd2910aa1cd0.png">
+</p>
+
+<h4>Create My Route_redirect_login</h4>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80025242/147796724-8165ee41-14ba-4b62-89fb-070c45806138.png">
+</p>
+
+</details>
+
+<br/>
