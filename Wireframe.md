@@ -13,7 +13,7 @@ Link
 <br/>
 
 - **Low-fidelity wireframe** : [MeMoryRoad Low-fidelity Wireframe Link](https://www.figma.com/file/9IeoSztKvyQ1PIp8RYEUBv/21.12.28-MeMoryRoad-01-WireFrame?node-id=2%3A2)
-- **High-fidelity wireframes** : [MeMoryRoad High-fidelity Wireframe Link](https://www.figma.com/file/l8nCIvgwRfUeGw5jXLLTA0/21.12.28-MeMoryRoad-02-WireFrame?node-id=0%3A1)
+- **High-fidelity wireframe** : [MeMoryRoad High-fidelity Wireframe Link](https://www.figma.com/file/l8nCIvgwRfUeGw5jXLLTA0/21.12.28-MeMoryRoad-02-WireFrame?node-id=0%3A1)
 
 <br/>
 
