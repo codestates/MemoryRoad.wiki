@@ -1,9 +1,9 @@
-Wireframe
+Prototype
 =========
 
 <br/>
 
-와이어프레임은 프로젝트의 UI/UX 고민을 담고 있습니다.
+프로토타입은 프로젝트의 UI/UX 고민을 담고 있습니다.
 
 <br/>
 
@@ -12,8 +12,8 @@ Link
 
 <br/>
 
-- **Low-fidelity wireframe** : [MeMoryRoad Low-fidelity Wireframe Link](https://www.figma.com/file/9IeoSztKvyQ1PIp8RYEUBv/21.12.28-MeMoryRoad-01-WireFrame?node-id=2%3A2)
-- **High-fidelity wireframe** : [MeMoryRoad High-fidelity Wireframe Link](https://www.figma.com/file/l8nCIvgwRfUeGw5jXLLTA0/21.12.28-MeMoryRoad-02-WireFrame?node-id=0%3A1)
+- **Low-fidelity prototype** : [MeMoryRoad Low-fidelity Prototype Link](https://www.figma.com/file/9IeoSztKvyQ1PIp8RYEUBv/21.12.28-MeMoryRoad-01-WireFrame?node-id=2%3A2)
+- **High-fidelity prototype** : [MeMoryRoad High-fidelity Prototype Link](https://www.figma.com/file/l8nCIvgwRfUeGw5jXLLTA0/21.12.28-MeMoryRoad-02-WireFrame?node-id=0%3A1)
 
 <br/>
 
@@ -22,7 +22,7 @@ Details
 
 <br/>
 
-**Low-fidelity wireframe**
+**Low-fidelity prototype**
 
 <br/>
 
@@ -39,7 +39,7 @@ Details
 
 <br/>
 
-**High-fidelity wireframes**
+**High-fidelity prototype**
 
 <br/>
 
