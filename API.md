@@ -14,7 +14,7 @@ Link
 
 <br/>
 
-[Memory-Road-API](https://app.swaggerhub.com/apis/PippasSong/memoryroad/1.0.0?loggedInWithGitHub=true)
+[Memory-Road-API](http://server.memory-road.net/api-docs)
 
 <br/>
 
