@@ -154,7 +154,7 @@ Details
 
 <h3>routes</h3>
 
-![](https://images.velog.io/images/haribo/post/c3c519b0-6ea0-4986-b5c1-65b1c9ac6748/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-31%2017-14-15.png)
+![](https://images.velog.io/images/haribo/post/e28a21d5-1ce9-469c-b851-d0a14576f24b/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-01-21%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%202.57.27.png)
 
 <details>
 <summary>GET /routes</summary>
