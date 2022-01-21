@@ -71,7 +71,7 @@ Details
 <summary>POST /users/auth/oauth/google</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/cf6290e0-96b4-423b-b766-70bdb037f019/usersgoogle.png)
+![](https://images.velog.io/images/haribo/post/5d9869bc-85cf-4fa7-8dd0-90a6411e5d9c/post%20users%20google.png)
 
 
 </div>
@@ -81,7 +81,7 @@ Details
 <summary>POST /users/auth/oauth/naver</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/e765b286-aa14-4654-b50d-6ac98b8d522e/usersnaver.png)
+![](https://images.velog.io/images/haribo/post/e073ee1a-ee61-4a39-96cc-15ed33ec9b01/post%20users%20naver.png)
 
 
 </div>
