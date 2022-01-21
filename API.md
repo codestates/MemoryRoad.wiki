@@ -98,10 +98,40 @@ Details
 </details>
 
 <details>
+<summary>PATCH /users/profile</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/893c142c-0606-4165-8c88-f41ee5c8ab8f/patch%20users%20profile.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>PATCH /users/user-name</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/abe33493-aa22-46f6-89f9-a94b32522c40/patch%20users%20user-name.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>PATCH /users/password</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/c015b380-16f3-4c72-b169-829a038c2e44/patch%20users%20password.png)
+
+
+</div>
+</details>
+
+<details>
 <summary>POST /users/auth/local/email</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/11a19627-1ce0-4440-b1bd-79339d74a57c/usersemail.png)
+![](https://images.velog.io/images/haribo/post/527aa8cc-fbae-4644-82f8-4ed8188a45b7/post%20users%20email.png)
 
 
 </div>
@@ -111,7 +141,7 @@ Details
 <summary>POST /users/auth/local/password</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/5462f5e6-9586-4b62-b8d0-632707ed457c/userspassword.png)
+![](https://images.velog.io/images/haribo/post/8a5a0ee8-c5e8-49d2-98ec-9e38be5bcb2f/post%20users%20password.png)
 
 
 </div>
