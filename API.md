@@ -14,7 +14,7 @@ Link
 
 <br/>
 
-[Memory-Road-API](http://server.memory-road.net/api-docs)
+[Memory-Road-API](https://server.memory-road.net/api-docs)
 
 <br/>
 
