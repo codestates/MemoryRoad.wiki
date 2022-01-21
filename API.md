@@ -160,7 +160,7 @@ Details
 <summary>GET /routes</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/d7c021c9-85ae-4f74-9655-0c305c15ea48/routesget.png)
+![](https://images.velog.io/images/haribo/post/a7018a39-89c2-4eb1-8955-ac97e292d6d0/get%20routes.png)
 
 
 </div>
@@ -170,7 +170,17 @@ Details
 <summary>POST /routes</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/a561267c-e67b-41e6-97fc-95270f0d12f6/routespost.png)
+![](https://images.velog.io/images/haribo/post/b78bf9b5-40f1-4fe1-99b0-3a8f8d85a195/post%20routes.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>GET /routes/{routeId}</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/56f54879-5c33-497b-896c-6f75b714aacd/get%20routes%20id.png)
 
 
 </div>
@@ -180,7 +190,7 @@ Details
 <summary>PATCH /routes/{routeId}</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/1d89daa4-7ab0-47f9-8db5-3bab1cca7d2e/routespatch.png)
+![](https://images.velog.io/images/haribo/post/c5342ec4-0d7d-4592-890c-7e6e8802b3b4/patch%20routes%20id.png)
 
 
 </div>
@@ -190,7 +200,7 @@ Details
 <summary>DELETE /routes/{routeId}</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/705e1659-c545-45a6-87cf-a7a02b39f89e/routesdelete.png)
+![](https://images.velog.io/images/haribo/post/9e5f2c75-36fd-4208-863b-a1d354880e21/delete%20routes%20id.png)
 
 
 </div>
