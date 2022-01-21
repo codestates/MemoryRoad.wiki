@@ -91,7 +91,7 @@ Details
 <summary>POST /users/auth/local</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/16c57bfa-232c-4b70-b3ce-d9497486cef0/userslogin.png)
+![](https://images.velog.io/images/haribo/post/53c5b85e-88d4-4f53-9db8-de10a8fb0c68/post%20users%20local.png)
 
 
 </div>
