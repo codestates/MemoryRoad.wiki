@@ -250,13 +250,13 @@ Details
 
 <h3>wards</h3>
 
-![](https://images.velog.io/images/haribo/post/2dbbd31d-1c49-4203-b373-3bdea5a7fc31/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-30%2023-40-53.png)
+![](https://images.velog.io/images/haribo/post/3294a823-8c54-4cc9-8e30-a2c0eace14a6/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-01-21%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%204.58.58.png)
 
 <details>
 <summary>GET /wards</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/5afc9cd3-0c65-449d-acd5-4ff715cee5d0/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-31%2000-04-28.png)
+![](https://images.velog.io/images/haribo/post/fc3a8965-c8ed-48d2-9446-77cf1cfbe1bc/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-01-21%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%204.59.19.png)
 
 
 </div>
