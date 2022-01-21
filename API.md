@@ -207,10 +207,10 @@ Details
 </details>
 
 <details>
-<summary>GET /routes/{routeId}/pins</summary>
+<summary>POST /routes/{routeId}/pins</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/13e4d93c-7a8d-443d-b209-8a1b759e3ae4/getpins.png)
+![](https://images.velog.io/images/haribo/post/ff076cc1-15b6-4fb8-8e11-d905b3bed6c6/post%20routes%20id%20pins.png)
 
 
 </div>
@@ -220,7 +220,7 @@ Details
 <summary>PATCH /routes/{routeId}/pins/{pinId}</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/bdc91831-a76e-4d72-9471-53e1566d64af/patchpins.png)
+![](https://images.velog.io/images/haribo/post/d7e810ba-5805-4f67-a86c-1f8b6ac8d762/patch%20routes%20id%20pins.png)
 
 
 </div>
@@ -230,7 +230,17 @@ Details
 <summary>DELETE /routes/{routeId}/pins/{pinId}</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/e8d0af55-ebc1-4247-aa64-749453cb962e/deletepins.png)
+![](https://images.velog.io/images/haribo/post/dff26474-f6aa-48dc-97b5-4a976c33439d/delete%20routes%20id%20pins.png)
+
+
+</div>
+</details>
+
+<details>
+<summary>DELETE /routes/{routeId}/pins/{pinId}/pictures/{pictureId}</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/336fece8-0c8c-4298-8073-b7cb4ce8fddc/delete%20picture.png)
 
 
 </div>
