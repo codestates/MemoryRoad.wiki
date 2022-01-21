@@ -24,7 +24,7 @@ Details
 <br/>
 <h3>users</h3>
 
-![](https://images.velog.io/images/haribo/post/ca09a76f-b182-48c0-918a-6e4fdaa26b6a/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-12-31%2009-33-32.png)
+![](https://images.velog.io/images/haribo/post/d5b467d5-0b4f-4e2b-85c8-1fc1a59c2aee/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-01-21%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%201.23.38.png)
 
 <details>
 <summary>POST /users</summary>
