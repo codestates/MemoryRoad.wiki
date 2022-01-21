@@ -61,7 +61,7 @@ Details
 <summary>POST /users/auth/oauth/kakao</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/aa32d117-f060-45b1-9234-129cab9f28de/userskakao.png)
+![](https://images.velog.io/images/haribo/post/3b44773e-ed2a-47b8-9053-aaeddd5d63e1/post%20users%20kakao.png)
 
 
 </div>
