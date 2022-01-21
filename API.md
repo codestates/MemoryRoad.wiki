@@ -36,21 +36,12 @@ Details
 </div>
 </details>
 
-<details>
-<summary>PATCH /users</summary>
-<div markdown="1">
-
-![](https://images.velog.io/images/haribo/post/59e6f785-f748-4cd1-90d7-89ff058ebc1d/userspatch.png)
-
-
-</div>
-</details>
 
 <details>
 <summary>DELETE /users</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/5794229a-492f-46d1-8866-43bc5756f85e/usersdelete.png)
+![](https://images.velog.io/images/haribo/post/84d2e481-436c-417d-9dfe-a2f76b2dccf3/del%20users.png)
 
 
 </div>
