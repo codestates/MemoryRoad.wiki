@@ -30,7 +30,7 @@ Details
 <summary>POST /users</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/3dca514b-7849-497f-9197-654d511f411f/userspost.png)
+![](https://images.velog.io/images/haribo/post/c1af965d-ff4e-4a44-aa83-5f6eb90d01b9/server.memory-road.net_api-docs_%20(1).png)
 
 
 </div>
