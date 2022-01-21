@@ -48,6 +48,16 @@ Details
 </details>
 
 <details>
+<summary>GET /users/auth</summary>
+<div markdown="1">
+
+![](https://images.velog.io/images/haribo/post/86ce7e50-348a-4711-b0d6-b6254488a92b/get%20users%20auth.png)
+
+
+</div>
+</details>
+
+<details>
 <summary>POST /users/auth/oauth/kakao</summary>
 <div markdown="1">
 
@@ -107,15 +117,7 @@ Details
 </div>
 </details>
 
-<details>
-<summary>GET /users/auth</summary>
-<div markdown="1">
 
-![](https://images.velog.io/images/haribo/post/cb31d439-a645-44a5-9a22-59520216b0fb/userslogout.png)
-
-
-</div>
-</details>
 
 <br/>
 
