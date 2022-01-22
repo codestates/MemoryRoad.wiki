@@ -4,15 +4,15 @@
 
    |        이름          |      포지션        |    GITHUB   |
    |:---: | :---: |  :---: |
-   | 양재영(팀장)   |   Back-End   |[<img width="163" alt="양재영" src="https://user-images.githubusercontent.com/60086935/147715821-375ee691-cefe-469d-b07c-41aff7f615a3.png">](https://github.com/jyang510)|
-   | 김동운(팀원) | Back-End     | [<img width="163" alt="김동운" src="https://user-images.githubusercontent.com/60086935/147715822-b56232c3-b4e6-4827-8bba-85c701895222.png">](https://github.com/PippasSong)|
-   | 이승연(팀원)| Front-End   |[<img width="163" alt="이승연" src="https://user-images.githubusercontent.com/60086935/147715820-27c33a93-552a-49ba-a366-100001a9394d.png">](https://github.com/ciocio97)|
-   | 노학민(팀원)|   Front-End     | [<img width="163" alt="노학민" src="https://user-images.githubusercontent.com/60086935/147715816-aa4f63bd-9704-4d0d-88d9-376820c55574.png">](https://github.com/haagmin5382)|
+   | 양재영(팀장)   |   Back-End   |[<img width="163" alt="양재영" src="https://user-images.githubusercontent.com/60086935/147715821-375ee691-cefe-469d-b07c-41aff7f615a3.png">](https://github.com/jyang510{:target="_blank"})|
+   | 김동운(팀원) | Back-End     | [<img width="163" alt="김동운" src="https://user-images.githubusercontent.com/60086935/147715822-b56232c3-b4e6-4827-8bba-85c701895222.png">](https://github.com/PippasSong{:target="_blank"})|
+   | 이승연(팀원)| Front-End   |[<img width="163" alt="이승연" src="https://user-images.githubusercontent.com/60086935/147715820-27c33a93-552a-49ba-a366-100001a9394d.png">](https://github.com/ciocio97{:target="_blank"})|
+   | 노학민(팀원)|   Front-End     | [<img width="163" alt="노학민" src="https://user-images.githubusercontent.com/60086935/147715816-aa4f63bd-9704-4d0d-88d9-376820c55574.png">](https://github.com/haagmin5382{:target="_blank"})|
 
 
 ## 팀장 양재영
 - position: Back-End
-- github ID: [jyang510](https://github.com/jyang510)
+- github ID: [jyang510](https://github.com/jyang510{:target="_blank"})
 - stack: 
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=NestJS&logoColor=white">
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=white">
