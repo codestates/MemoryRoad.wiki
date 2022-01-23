@@ -10,7 +10,6 @@
   - [DB schema](https://github.com/codestates/MemoryRoad/wiki/DB-Schema)
   - [Prototype](https://github.com/codestates/MemoryRoad/wiki/Prototype)
   - [UI Design](https://github.com/codestates/MemoryRoad/wiki/UI-Design)
-  - Final App View
   - [API](https://github.com/codestates/MemoryRoad/wiki/API)
   - [Flow Chart](https://github.com/codestates/MemoryRoad/wiki/Flow-Chart)
   - [System Architecture](https://github.com/codestates/MemoryRoad/wiki/System-Architecture)
