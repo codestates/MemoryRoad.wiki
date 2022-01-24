@@ -42,6 +42,7 @@
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=white">
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
+<img src="https://img.shields.io/badge/TypeORM-F24E1E?style=for-the-badge&logo=&logoColor=white">
 <img src="https://img.shields.io/badge/JSON%20Web%20Tokens-000000?style=for-the-badge&logo=JSON%20Web%20Tokens&logoColor=white">
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white">
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white">
@@ -49,10 +50,21 @@
 <summary>contributions</summary>
 <div markdown="1">
 
-  - 
-  - 
-  - 
-  - 
+#### 1. 루트 CRUD API 구현
+- class-validator, class-transformer를 이용한 유효성 검사
+- multer를 이용한 사진 업로드
+- 트랜잭션 사용
+- 페이지네이션 구현
+- 키워드, 위도, 경도를 이용한 검색 기능 구현
+- JWT을 이용한 자원 인가
+#### 2. 루트 검색 페이지 구현
+- 키워드별 검색, 필터 기능 구현
+- 검색 결과 랜더링
+- 페이지네이션 구현
+#### 3. 프로젝트 기여
+- RESTful API 디자인, swagger를 활용한 문서화
+- DB스키마 디자인
+- ESlint 설정
 
 </div>
 </details>
