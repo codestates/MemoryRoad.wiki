@@ -18,17 +18,45 @@
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=white">
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
+<img src="https://img.shields.io/badge/TypeORM-F24E1E?style=for-the-badge&logo=&logoColor=white">
 <img src="https://img.shields.io/badge/JSON%20Web%20Tokens-000000?style=for-the-badge&logo=JSON%20Web%20Tokens&logoColor=white">
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white">
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white">
 <details>
 <summary>contributions</summary>
 <div markdown="1">
 
-  - 
-  - 
-  - 
-  - 
+**1. 사용자 CRUD API 구현**
 
+- 로컬 로그인, 구글, 네이버, 카카오 oauth 소셜 로그인, 로그아웃 API 구현
+- 회원 정보 수정, 회원 정보 확인, 회원 정보 삭제 API 구현
+    - JWT, bcript를 통한 사용자 정보 보안 강화 구현
+    - multer를 이용한 사용자 프로필 사진 업로드 구현
+
+**2.  AWS HTTPS 서버 배포**
+
+- ec2, s3를 통해 이용하여 서버, 클라이언트 배포
+- 도메인을 구입하여 Route53로 도메인 네임 서버 등록
+- Cloudfront 배포를 통해 원본 s3의 처리 속도를 향상
+- ELB를 통해 ACM의 SSL 인증서를 탑재해 보안 강화 및 Cloudefront를 연결
+
+**3. 서울특별시 각 지역구 별 루트 분포 시각화 구현** 
+
+- 행정구역 SHP파일, QGIS로 서울특별시 지역구 좌표를 얻어 서울특별시 지도 그림 구현
+- 지역구 별 루트 개수에 따른 분포도 색 기능 구현
+- 다른 페이지에서 루트, 핀의 수정이 이뤄질 경우, 핀의 지역 정보를 토대로 DB의 지역 루트 개수 재조정하는 기능 구현
+
+**4. 내 루트 모아보기 페이지 구현**
+
+- 사용자가 만든 루트를 지도상에 색상 별로 나눠 보여주는 기능 구현
+- 사용자가 만든 루트가 없을 경우 루트 생성 페이지로 redirect시키는 기능 구현
+- 핀 클릭시 화면 하단에 사용자가 저장한 사진을 나열되고 사진 클릭시 확대되는 기능 구현
+
+**5. 프로젝트 기여**
+
+- RESTful API 디자인, swagger를 활용한 문서화
+- 주 2회 KPT 회고 문서 작성
+- 깃 위키 문서 작성
 </div>
 </details>
 
