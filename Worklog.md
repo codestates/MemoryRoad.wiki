@@ -35,7 +35,7 @@
 
 
 ## 팀원 김동운
-- position: Back-End
+- position: Back-End -> Front-End
 - github ID: [PippasSong](https://github.com/PippasSong)
 - stack: 
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=NestJS&logoColor=white">
@@ -44,6 +44,7 @@
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
 <img src="https://img.shields.io/badge/JSON%20Web%20Tokens-000000?style=for-the-badge&logo=JSON%20Web%20Tokens&logoColor=white">
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white">
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white">
 <details>
 <summary>contributions</summary>
 <div markdown="1">
