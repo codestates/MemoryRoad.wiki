@@ -5,9 +5,6 @@
 - [브랜치 이름 형식](#브랜치-이름-형식)
 - [PR 형식](#pr-형식)
 - [Issue 형식](#issue-형식)
-- 변수 이름 - Camel-case
-- 파일, 폴더 & 생성자 이름 - Pascal-case
-- node & npm 버전 통일
 
 
 
