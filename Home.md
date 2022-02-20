@@ -1,25 +1,28 @@
-Logo
+<br/>
+
+<p align="center">
+ <img src="https://user-images.githubusercontent.com/80025242/154692209-401083a5-c832-4b5d-8945-e5abb380e6a7.png" alt="memory-road-logo" />
+</p>
+
+
+📍 MemoReroad - record web app
+=============================
+<br/>
+기억을 찾아 갤러리를 헤매는 당신을 위한 기록앱, memory-road
+<br/>
+당신의 특별한 순간을 장소와 함께 기록해보세요.
+<br/>
+<br/>
+
+[📎 프로젝트 배포 링크](https://memory-road.net/)
+<br>
+[📎 프로젝트 노션 링크](https://codestates.notion.site/11-MOCO-Memory-Road-7344cf346f26456bac0ac6f93b0cbc41)
+
+<br>
+
+✍🏻 Feature
 =============
-<br>
-
-![MeMoryRoadLogo](https://user-images.githubusercontent.com/60086935/147746699-55a6b53a-b9a1-4a14-85a2-7df6f64ca18d.png)
-
-
-About
-=============
-기억을 찾아 갤러리를 헤매는 당신을 위한 기록웹, Memory Road
-<br>
-장소마다 하나씩 하나씩 기억해야 했던 과거를 뒤로 하고 루트 별로 관리하세요. 
-<br>
-<br>
-
-
-https://memory-road.net/
-
-<br>
-
-Feature
-=============
+<br/>
 
  - 지도에서 원하는 장소를 사진, 글과 함께 저장할 수 있습니다.
  
@@ -29,10 +32,19 @@ Feature
  
  - 스토리 카드의 지역별 분포를 볼 수 있습니다.
 
+<br>
 
+💡 Final Render
+===============
 
+<br/>
+<p align="center"><b>Main</b></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/80025242/154796476-9a80167b-932c-4122-83f3-b0cf63d7990b.gif" alt="memory-road-gif-1"/></p>
 
-
+<br/>
+<p align="center"><b>Create Story Card</b></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/80025242/154796991-f11f0825-7041-4cb8-923d-3226d1bebc08.gif" alt="memory-road-gif-2"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/80025242/154797241-47bd2ae2-3c1e-4417-9e7c-ffd1d1132e41.gif" alt="memory-road-gif-3"/></p>
 
 
 
