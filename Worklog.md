@@ -115,10 +115,13 @@
 <summary>contributions</summary>
 <div markdown="1">
 
-  - 
-  - 
-  - 
-  - 
+#### 1. 루트 CRUD 기능 구현
+
+* 루트 생성 페이지 (Create) 
+  - 카카오 지도 API 사용한 장소(주소) 검색 기능, 장소 정보 저장 기능
+  - Formdata를 활용한 사진 업로드 기능
+  - react-grid-layout 라이브러리를 활용해 해당 장소의 시간 조절, 순서 조정 기능
+  - Select box
 
 </div>
 </details>
